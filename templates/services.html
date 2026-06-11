@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block title %}Services{% endblock title %}
+
+{% block body %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Our Services</h1>
+        <p class="lead text-muted">
+            Enjoy our delicious frozen treats for every occasion 🍦
+        </p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Ice Cream -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="/static/img/service1.jpg" class="card-img-top" alt="Ice Cream">
+                <div class="card-body text-center">
+                    <h3>🍨 Ice Cream</h3>
+                    <p>
+                        Choose from a wide range of delicious flavors including
+                        Vanilla, Chocolate, Strawberry, Mango, and many more.
+                    </p>
+                    <button class="btn btn-primary">Explore Flavors</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Softy -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="/static/img/service2.jpg" class="card-img-top" alt="Softy">
+                <div class="card-body text-center">
+                    <h3>🍦 Softy</h3>
+                    <p>
+                        Fresh and creamy softy available in Chocolate, Vanilla,
+                        and Mixed flavors for a smooth melt-in-mouth experience.
+                    </p>
+                    <button class="btn btn-success">Order Softy</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Family Pack -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="/static/img/service3.jpg" class="card-img-top" alt="Family Pack">
+                <div class="card-body text-center">
+                    <h3>👨‍👩‍👧‍👦 Family Pack</h3>
+                    <p>
+                        Large family packs perfect for parties, celebrations,
+                        and enjoying together with your loved ones.
+                    </p>
+                    <button class="btn btn-warning">View Packs</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock body %}
